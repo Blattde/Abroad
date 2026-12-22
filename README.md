@@ -6,4 +6,4 @@ Spielen: https://blattde.github.io/Abroad/
 
 Gespielt wird mit Tastatur und Maus. Die Taste H zeigt im Spiel die Steuerung.
 
-Das ganze Spiel steckt in `index.html`. Enthalten sind [three.js](https://threejs.org) (MIT-Lizenz) und die Schrift Fredoka (SIL Open Font License).
+Das ganze Spiel steckt in `index.html`. Enthalten sind [three.js](https://threejs.org) (MIT-Lizenz) und die Schrift Grandstander (SIL Open Font License).
